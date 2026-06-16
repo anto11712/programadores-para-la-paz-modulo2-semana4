@@ -1,0 +1,13 @@
+Que las comunidades o iniciativas ciudadanas puedan construir sus propias herramientas tecnologicas es 
+fundamental para fortalecer su autonomia digital. Tecnologias abiertas como Node.js eliminan barreras 
+economicas, ya que son gratuitas y cuentan con una comunidad global que comparte conocimiento libremente.
+Esto permite que organizaciones sociales, colectivos o iniciativas con pocos recursos puedan desarrollar 
+plataformas propias sin depender de software costoso o privativo. Construir herramientas propias tambien 
+da control sobre los datos y la informacion, evitando depender de servicios externos que podrian limitar 
+unciones o cobrar por su uso. Ademas, al usar tecnologias abiertas, cualquier persona con conocimientos 
+basicos de programacion puede entender, modificar y mejorar el codigo existente. Esto fomenta la colaboracion 
+y el aprendizaje colectivo, ya que el codigo puede compartirse y reutilizarse en otros proyectos similares.
+Para iniciativas ciudadanas, tener su propia tecnologia significa poder responder rapidamente a necesidades 
+especificas de su comunidad sin intermediarios. En conclusion, las tecnologias abiertas como Node.js 
+democratizan el desarrollo de software y permiten que mas personas participen activamente en la construccion 
+de soluciones digitales para su entorno.
